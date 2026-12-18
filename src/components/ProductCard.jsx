@@ -40,7 +40,7 @@ export default function ProductCard({ product }) {
             {RUBRO_LABELS[product.rubro] ?? product.rubro}
           </span>
           <h3>{product.name}</h3>
-
+          <p>{product.description}</p>
           <ul className="card-attributes">
             <li>{product.duracionOPeso}</li>
             <li>{TEMPERATURA_LABELS[product.temperaturaModo]}</li>
